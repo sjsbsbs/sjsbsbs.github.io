@@ -419,24 +419,6 @@ Description: iOS27-inspired system animations for iOS15-18. Purchase and device 
 Name: iOS27 Animation
 Author: Banana
 
-Package: org.coolstar.sileo
-Architecture: iphoneos-arm64
-Version: 5.2.0-18
-Section: Axs-Tweaks
-Maintainer: Axs
-Depends: firmware (>= 11.0), firmware(>=12.2) | org.swift.libswift (>=5.0), coreutils (>= 8.30-1), dpkg (>= 1.19.4-1), apt (>= 1.8.2), libzstd1
-Filename: debs/org.coolstar.sileo_5.2.0-18_iphoneos-arm64.deb
-Size: 2779680
-MD5sum: c98370f8647a685f78cf1bc4835e7be3
-SHA1: de3e41c7634f587bc81ac5196a70bbc7eed7d693
-SHA256: 05e920b2bc9b9b223269fb341fdbb08128fe82520eda2d28e0d545dbc8d2bcd7
-SHA512: 63fcc52fe15b879c61be2bcb11aa6b79b4a69f82d7f4f02c4f25cd89fa402eecebe61cd1735af67912755178ce26806f6d1be830c3f1ecc82f98dfbd3a9de92a
-Description: 在 v2.5.1 原版基础上，增加了自动保存插件包、直接下载 deb、指定版本下载、插件包大小显示等功能。
-Name: Sileo 无根
-Author: Amy While & Axs
-Icon: https://axs66.github.io/pro/icon/sileo.png
-Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
-
 Package: org.mr.bioprotectxs-rootless
 Architecture: iphoneos-arm64
 Version: 4.7-4
