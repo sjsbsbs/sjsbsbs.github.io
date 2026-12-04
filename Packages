@@ -500,27 +500,6 @@ Author: Dustin Howett
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
-Package: xyz.cypwn.anxietea
-Architecture: iphoneos-arm64
-Version: 1.2.0k
-Section: Tweaks
-Maintainer: CyPwn
-Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
-Conflicts: dev.tattle
-Replaces: dev.tattle
-Filename: debs/xyz.cypwn.anxietea_1.2.0k_iphoneos-arm64.deb
-Size: 1939482
-MD5sum: e6177d2b1ae95721cb833e0dd2ff9fff
-SHA1: 9d19906fb5c07992d0dd8c0ba68d3471222c4e63
-SHA256: d72b535a7b6653110b8ea146266d139c23458ce6c5cc3cc9e0b88e57f7cb3cbf
-SHA512: ddc26ef90db641102db1503ddc3f8941395392c2c3223fdbc98f27ff5c7b3eb0cca2e176964628330ba4c7da3179c65e763fced1e841c564f4bef334868cba78
-Description: Network monitor and firewall for your iPhone. Cracked by trwmd34.
-Depiction: https://repo.cypwn.xyz/depiction/3662
-SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3662
-Icon: https://repo.cypwn.xyz/packages/AnxieTea-Rootless/icon.png
-Name: AnxieTea
-Author: AADiOS
-
 Package: xyz.cypwn.opensshcc
 Architecture: iphoneos-arm64
 Version: 1.1.0
