@@ -96,6 +96,25 @@ Author: Netskao
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: com.Axs.adguard
+Architecture: iphoneos-arm64
+Version: 0.0.1
+Section: 破解插件
+Maintainer: Axs
+Installed-Size: 1756
+Depends: mobilesubstrate
+Filename: debs/com.Axs.adguard_0.0.1_iphoneos-arm64.deb
+Size: 346992
+MD5sum: 4f5d7a914d1d25bf90c7f5a74353bd97
+SHA1: ee2e79811c876043a7f96eb64d75eea19872c2df
+SHA256: ce23085b64b529cf94f7c750ea024165f6134012b68eb166af8dfd66069a256b
+SHA512: 21bef30813ef8c59d7b1a9902bf09ac544a03ffc93f9be70b4cbff93e32666a9b4074f5c20e22511399d51078542492c49f53171483c6471ce383f2a881aa986
+Description: AdGuard解锁会员。AdGuard 是 Safari 的超高效广告拦截器。它不仅可以删除烦人的 广告，还可以通过高级跟踪保护保护您的隐私。
+Name: AdGuard 解锁会员
+Author: 🅷🆆
+Icon: https://axs66.github.io/pro/icon/adguard.png
+Sileodepiction: https://axs66.github.io/pro/sileodepiction/adguard/js.json
+
 Package: com.Axs.copylog
 Architecture: iphoneos-arm64
 Version: 1.7.1
