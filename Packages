@@ -77,6 +77,25 @@ Author: Ivano Bilenchi
 Sponsor: 搬运工
 Icon: https://chinesebuilding.club/pic/cydia.png
 
+Package: byg.iosios.net.limneoscrack-rootless
+Architecture: iphoneos-arm64
+Version: 1.1-3
+Section: 插件依赖
+Maintainer: 搬运工
+Installed-Size: 152
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/byg.iosios.net.limneoscrack-rootless_1.1-3_iphoneos-arm64.deb
+Size: 10530
+MD5sum: aa81082445202f2d412abab1dd76c0ff
+SHA1: 8772cbdeffce258ade21638f995eccc0bc754c77
+SHA256: 8aad6ac324bcc570b71aec94cd1d07a8289a301e5d23a60fe4c6f1c2f52d9f84
+SHA512: 022a5592f79b96852e10412b48b848d07d88229def34d4853b86b3c24e38fd751bebb7f63f263784f4da23023adb02ae825d82b4948cb49bfb01c23cb8fae971
+Description: 解锁Limneos所有插件全功能通话录音破解、NFC破解等等，可以下载官方插件，再安装本插件进行破解！官方源http://limneos.net/repo
+Name: Limneos 插件破解-Rootless
+Author: Netskao
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
 Package: com.Axs.copylog
 Architecture: iphoneos-arm64
 Version: 1.7.1
@@ -331,6 +350,48 @@ Name: Sileo 无根
 Author: Amy While & Axs
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
+
+Package: org.mr.bioprotectxs-rootless
+Architecture: iphoneos-arm64
+Version: 4.7-4
+Section: 系统增强
+Maintainer: 搬运工
+Installed-Size: 2328
+Depends: byg.iosios.net.limneoscrack-rootless, preferenceloader
+Conflicts: byg.iosios.net.bioprotect.cn.rl, com.hk.bioprotect.cn.rl
+Filename: debs/org.mr.bioprotectxs-rootless_4.7-4_iphoneos-arm64.deb
+Size: 839282
+MD5sum: 80802f271d9c99a61133a1406abc8860
+SHA1: 7cc0e55d8e23bd16e1657dcb42f218f3e5c45f4c
+SHA256: 8ba3490a28006891a7020d18e2122a43fde069226090a217ccafadf0a51ca795
+SHA512: 4b228ec3b7a1d61767010274ec4609c91c9bb4af93430dd213ac83bedd56431e9eee982a3eb2664515a4709e5899e2bb430e1a77a30b4722388a655115bf760c
+Description: 使用面容ID或者指纹，保护你的APP，一款非常好用的软件保护插件，本插件已自带汉化，请卸载你的汉化插件再安装，更新也请卸载汉化包！
+Name: BioProtect-软件应用锁-Rootless
+Author: Elias Limneos
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
+
+Package: preferenceloader
+Architecture: iphoneos-arm64
+Version: 2.2.5
+Section: 插件依赖
+Maintainer: 搬运工
+Installed-Size: 308
+Depends: mobilesubstrate, firmware (>= 15.0)
+Filename: debs/preferenceloader_2.2.5_iphoneos-arm64.deb
+Size: 20356
+MD5sum: 70ea182105736e2d380dd4673821e4a0
+SHA1: ada6a5a5044771dfc294fd113ec3890ba1e3a017
+SHA256: 932ca68dee553ed15401b1bb3439d3fdead592aa89a1e91d3042d38a73d70078
+SHA512: 2b0b5e3f5bd0a9d8bb9a187de0e74d1dbfd8784ecd9be2f36472ba123f505c77bc960622a83b9a83421651164cc289290564bbd5985199118c1496ca6438a7ea
+Description: load preferences in style
+ 此版本是无根版本,其他越狱不要安装或更新
+ 本站基本上不搬运依赖，因fugu15越狱的特殊性，如果没有此插件依赖，设置选项会不显示插件，应群友要求，特此上架更新！
+Tag: role::hacker, purpose::library
+Name: PreferenceLoader
+Author: Dustin Howett
+Sponsor: 搬运工
+Icon: https://chinesebuilding.club/pic/cydia.png
 
 Package: xyz.cypwn.anxietea
 Architecture: iphoneos-arm64
