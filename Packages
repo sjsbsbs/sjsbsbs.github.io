@@ -256,6 +256,51 @@ Author: Amy While & Axs
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 
+Package: xyz.cypwn.anxietea
+Architecture: iphoneos-arm64
+Version: 1.2.0k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Conflicts: dev.tattle
+Replaces: dev.tattle
+Filename: debs/xyz.cypwn.anxietea_1.2.0k_iphoneos-arm64.deb
+Size: 1939482
+MD5sum: e6177d2b1ae95721cb833e0dd2ff9fff
+SHA1: 9d19906fb5c07992d0dd8c0ba68d3471222c4e63
+SHA256: d72b535a7b6653110b8ea146266d139c23458ce6c5cc3cc9e0b88e57f7cb3cbf
+SHA512: ddc26ef90db641102db1503ddc3f8941395392c2c3223fdbc98f27ff5c7b3eb0cca2e176964628330ba4c7da3179c65e763fced1e841c564f4bef334868cba78
+Description: Network monitor and firewall for your iPhone. Cracked by trwmd34.
+Depiction: https://repo.cypwn.xyz/depiction/3662
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3662
+Icon: https://repo.cypwn.xyz/packages/AnxieTea-Rootless/icon.png
+Name: AnxieTea
+Author: AADiOS
+
+Package: xyz.cypwn.opensshcc
+Architecture: iphoneos-arm64
+Version: 1.1.0
+Section: Control Center (Modules)
+Maintainer: CyPwn
+Depends: firmware (>= 11), openssh-server | openssh, mobilesubstrate, com.opa334.ccsupport, u.blanxd.sshswitch
+Breaks: u.blanxd.sshoncc (<< 1.5~b3)
+Replaces: u.blanxd.sshoncc (<< 1.5~b3)
+Filename: debs/xyz.cypwn.opensshcc_1.1.0_iphoneos-arm64.deb
+Size: 22732
+MD5sum: c0f8ddbe4cc0a2b2f0dc73a246d0ba27
+SHA1: c76469c2aa00c319a20dccdd6577296b3bea18b0
+SHA256: b8c60d9d7414d5a506a362c9a409a2f2e7e27a80f9d2b6e340c49524b2b72951
+SHA512: d67aad2871efe39bee11324ab57fa91819219ca1224d1d285b8a9079a8dcf84f357b437c3e81b01b3cd7d5c17a3f0f44ef7e57173831fdb7176edeb050e28a68
+Homepage: http://moreinfo.thebigboss.org/moreinfo/depiction.php?file=opensshccDp
+Description: OpenSSH toggle in CC
+Depiction: https://repo.cypwn.xyz/depiction/2023
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/2023
+Author: BlanxdH <blanxd.h@gmail.com>
+Name: OpenSSH CC Toggle
+Sponsor: thebigboss.org <http://thebigboss.org>
+dev: blanxd
+Icon: https://repo.cypwn.xyz/assets/repo/Featured/opensshcctoggle.png
+
 Package: xyz.cypwn.panoramicview
 Architecture: iphoneos-arm64
 Version: 1.2.1k
