@@ -261,6 +261,23 @@ dev: kanuo
 Icon: https://jimkanuo.github.io/apt-repo/depictions/icon/snapbackup.png
 SileoDepiction: https://jimkanuo.github.io/apt-repo/depictions/com.snapbackup.json
 
+Package: hongguofn
+Architecture: iphoneos-arm64
+Version: 2.2.13
+Section: Tweaks
+Maintainer: Junhong
+Installed-Size: 16112
+Filename: debs/hongguofn_2.2.13_iphoneos-arm64.deb
+Size: 8237088
+MD5sum: d48a53cedc26c8b0ea421651fc825b2f
+SHA1: b12fe4f079cd38d10aa332afea59d793a2c82e25
+SHA256: 161d68b2ddc29425d44439cec6112bb6aaec07b688da9961b2fbaaabf73fd6bb
+SHA512: fdfa62764822c2c8981336abcbe97adc42cce0eb4f9a208d9da88e272651c17893fbbe62a98d30153d2b3a9e0682046d3e39433872a7fb879984dc4fda9161b1
+Description: 适用于红果短剧与红果漫剧，支持液态玻璃底栏、界面净化、广告控制、播放增强与视频保存。
+Name: 红果净化
+Author: Junhong
+icon: https://huayuarc.github.io/icon/hongguo.png
+
 Package: iya.banana.ios27animation
 Architecture: iphoneos-arm64
 Version: 1.0.2
