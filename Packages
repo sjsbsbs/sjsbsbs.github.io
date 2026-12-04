@@ -256,3 +256,22 @@ Author: Amy While & Axs
 Icon: https://axs66.github.io/pro/icon/sileo.png
 Sileodepiction: https://axs66.github.io/pro/sileodepiction/sileo/js.json
 
+Package: xyz.cypwn.panoramicview
+Architecture: iphoneos-arm64
+Version: 1.2.1k
+Section: Tweaks
+Maintainer: CyPwn
+Depends: firmware (>= 15.0), mobilesubstrate, preferenceloader
+Filename: debs/xyz.cypwn.panoramicview_1.2.1k_iphoneos-arm64.deb
+Size: 1593632
+MD5sum: b792bcd2d164ba94eafbf604f9da060a
+SHA1: b85ebbdbe480c46aeb7a184c27042a46f77f2463
+SHA256: 76daeb39926a9ebdc82c3a9f56cda1c669b49dd92f4a4b1ea1fbc27b2976a16f
+SHA512: 4d96435a37a5cea2390bca2ea0b3b2911da929cbc6ff036289ef3c962e2eb85c5326b6d9d4910d3cd2d2e43a0d57f304b6910fe533108067e4d9962d24b87cd7
+Description: Two apps, full size, one swipe apart. Cracked by trwmd34.
+Depiction: https://repo.cypwn.xyz/depiction/3661
+SileoDepiction: https://repo.cypwn.xyz/sileo_depiction/3661
+Icon: https://repo.cypwn.xyz/packages/PanoramicView-Rootless/icon.png
+Name: PanoramicView
+Author: 82Flex
+
